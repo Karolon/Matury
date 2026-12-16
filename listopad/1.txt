@@ -1,0 +1,9 @@
+13
+16
+FFP
+def tablica2(A, i, n):
+    suma = 0
+    for i in range(n):
+        for j in range(n):
+            suma += A[i][j]
+    return suma

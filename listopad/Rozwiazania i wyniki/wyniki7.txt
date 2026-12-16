@@ -1,0 +1,21 @@
+7.1
+Emilia Wlodarczyk
+35
+
+7.2
+Obiektyw Canon 50mm
+Hulajnoga elektryczna Xiaomi
+Telewizor LG OLED 55
+
+7.3
+imie		nazwisko
+Daniel		Czarnecki
+Kinga		Krol
+Sebastian	Majewski
+Ewelina		Marciniak
+Barbara		Sobczak
+Agnieszka	Wojcik
+
+7.4
+Telewizor LG OLED 55
+Marek Piotrowski

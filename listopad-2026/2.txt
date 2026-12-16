@@ -1,0 +1,12 @@
+2.1
+C
+DD
+BCBC
+CADDCADD, CADDCDDD, CDDDCADD, CDDDCDDD
+
+2.2
+
+m = log_2 (n) 
+ponieważ n = 2^m	
+
+2.3

@@ -1,0 +1,3 @@
+P > 0 wykonuj
+mod P
+P div 10
